@@ -14,6 +14,27 @@ A complete CAD model of a small hydro unit: a **vertical-shaft Pelton runner** f
 | **Frames** | Skid 1100 × 500 mm (SHS 40×40×2), gearbox tower 450 × 450 mm (SHS 30×30×2) |
 | **Model** | 475 components in Inventor, 71 parts-list line items |
 
+## My contribution
+
+Team project for **MCT261** at Ain Shams University – Faculty of Engineering (Mechatronics), Fall 2026. My part: **the runner, housing, tank, pulleys and belt**, the assemblies around them, and the dynamic simulation.
+
+**Parts I sketched and modelled**
+- R1 Pelton bucket, R2 runner side disc, R3 runner hub
+- H1 Pelton housing, H2 housing lid, H3 tailrace tank
+- D1 output pulley, D2 generator pulley
+
+**Assembly work**
+- Tower frame F2 on the skid frame F1
+- 12 Pelton buckets between the side discs on the hub (circular pattern)
+- Pelton housing with the tailrace tank, mounted on the frame
+- Injector assembly with the housing inside the tank
+- Final top-level assembly (shared with two teammates)
+
+**Drive and simulation**
+- Output and generator pulleys and the V-belt, generated with the Design Accelerator V-belt generator
+- Keyways of both pulleys
+- Dynamic Simulation: joints, runner torque, generator drag and the speed check
+
 ## Dynamic simulation
 
 ![Inventor Dynamic Simulation](media/dynamic_simulation.gif)
@@ -102,24 +123,3 @@ renders/                                01_hero.jpg … 09_top.jpg
 
 **To open in Inventor:** unzip the Pack and Go, open `frame final final final.ipj` as the active project, then open `Workspaces/Workspace/frame final final final.iam` (the top-level assembly).
 **Any other CAD tool** (SolidWorks, Fusion, FreeCAD …): open `cad/Pelton_turbine_assembly.step`.
-
-## My contribution
-
-Team project for **MCT261** at Ain Shams University – Faculty of Engineering (Mechatronics), Fall 2026. My part: **the runner, housing, tank, pulleys and belt**, the assemblies around them, and the dynamic simulation.
-
-**Parts I sketched and modelled**
-- R1 Pelton bucket, R2 runner side disc, R3 runner hub
-- H1 Pelton housing, H2 housing lid, H3 tailrace tank
-- D1 output pulley, D2 generator pulley
-
-**Assembly work**
-- Tower frame F2 on the skid frame F1
-- 12 Pelton buckets between the side discs on the hub (circular pattern)
-- Pelton housing with the tailrace tank, mounted on the frame
-- Injector assembly with the housing inside the tank
-- Final top-level assembly (shared with two teammates)
-
-**Drive and simulation**
-- Output and generator pulleys and the V-belt, generated with the Design Accelerator V-belt generator
-- Keyways of both pulleys
-- Dynamic Simulation: joints, runner torque, generator drag and the speed check
