@@ -86,10 +86,11 @@ The runner, bevel pair and belt run as one mechanism in Inventor Dynamic Simulat
 
 <p align="center"><img src="renders/07_exploded.jpg" width="420" alt="Exploded view of the turbine core"></p>
 
-## Drawings and design documents
+## Presentation, drawings and design documents
 
 | File | Content |
 |---|---|
+| [presentation/Pelton_turbine_presentation.pdf](presentation/Pelton_turbine_presentation.pdf) | Project presentation, 16 slides: how it works, design calculations, subsystems, simulation, drawings and my contribution |
 | [drawings/Pelton_turbine_drawings.pdf](drawings/Pelton_turbine_drawings.pdf) | 4 A3 sheets from the Inventor model: general arrangement (1:10), item balloons, parts list, runner detail (1:2) |
 | [docs/Drawing_Set_RevC_A3.pdf](docs/Drawing_Set_RevC_A3.pdf) | Design B manufacturing drawing set: register, GA, section A-A, bill of materials and an A3 drawing of every made part (first-angle, ISO 2768-mK) |
 | [docs/Build_Plan_RevC.pdf](docs/Build_Plan_RevC.pdf) | Purchased parts, stock and cut lists, how each part is made, assembly order, bolt torques, settings, commissioning |
@@ -117,6 +118,7 @@ cad/
   Pelton_turbine_Inventor_PackAndGo.zip Inventor 2026 Pack and Go (all parts + project file)
 docs/                                   Rev C design package (drawing set, build plan, guide, parameters)
 drawings/                               drawings made from the final model (PDF + sheet images)
+presentation/                           project presentation (PDF)
 media/dynamic_simulation.gif            Inventor Dynamic Simulation
 renders/                                01_hero.jpg … 09_top.jpg
 ```
