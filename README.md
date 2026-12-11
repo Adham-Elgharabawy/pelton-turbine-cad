@@ -84,7 +84,8 @@ The runner, bevel pair and belt run as one mechanism in Inventor Dynamic Simulat
 - **Frame Generator:** skid and gearbox tower from EN 10219-2 square hollow sections
 - **Design Accelerator:** bevel gears, V-belt transmission and key connections
 - **Content Center:** bearings, seals, retaining rings and fasteners (ISO / DIN)
-- **Assembly constraints and Dynamic Simulation** of the whole mechanism (my part of the team project)
+- **Assembly constraints** in sub-assemblies, then the full top-level assembly
+- **Dynamic Simulation** of the whole mechanism
 - Drawings, renders and presentation
 
 ## Files
@@ -102,7 +103,23 @@ renders/                                01_hero.jpg … 09_top.jpg
 **To open in Inventor:** unzip the Pack and Go, open `frame final final final.ipj` as the active project, then open `Workspaces/Workspace/frame final final final.iam` (the top-level assembly).
 **Any other CAD tool** (SolidWorks, Fusion, FreeCAD …): open `cad/Pelton_turbine_assembly.step`.
 
-## Project
+## My contribution
 
-Team project for **MCT261** at Ain Shams University – Faculty of Engineering (Mechatronics), Fall 2026.
-My part: assembly constraints and the dynamic simulation of the full mechanism.
+Team project for **MCT261** at Ain Shams University – Faculty of Engineering (Mechatronics), Fall 2026. My part: **the runner, housing, tank, pulleys and belt**, the assemblies around them, and the dynamic simulation.
+
+**Parts I sketched and modelled**
+- R1 Pelton bucket, R2 runner side disc, R3 runner hub
+- H1 Pelton housing, H2 housing lid, H3 tailrace tank
+- D1 output pulley, D2 generator pulley
+
+**Assembly work**
+- Tower frame F2 on the skid frame F1
+- 12 Pelton buckets between the side discs on the hub (circular pattern)
+- Pelton housing with the tailrace tank, mounted on the frame
+- Injector assembly with the housing inside the tank
+- Final top-level assembly (shared with two teammates)
+
+**Drive and simulation**
+- Output and generator pulleys and the V-belt, generated with the Design Accelerator V-belt generator
+- Keyways of both pulleys
+- Dynamic Simulation: joints, runner torque, generator drag and the speed check
